@@ -8,9 +8,9 @@
     "react-day-picker"
   ],
   "registryDependencies": [
-    "button",
-    "motion",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

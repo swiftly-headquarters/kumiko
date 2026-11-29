@@ -7,7 +7,7 @@
     "@base-ui/react"
   ],
   "registryDependencies": [
-    "motion"
+    "https://kumiko.swiftlylabs.net/r/motion.json"
   ],
   "files": [
     {

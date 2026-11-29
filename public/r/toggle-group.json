@@ -8,9 +8,9 @@
     "class-variance-authority"
   ],
   "registryDependencies": [
-    "motion",
-    "toggle",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/toggle.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

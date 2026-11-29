@@ -8,8 +8,8 @@
     "class-variance-authority"
   ],
   "registryDependencies": [
-    "separator",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/separator.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

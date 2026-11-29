@@ -9,15 +9,15 @@
     "lucide-react"
   ],
   "registryDependencies": [
-    "button",
-    "input",
-    "motion",
-    "separator",
-    "sheet",
-    "skeleton",
-    "tooltip",
-    "use-mobile",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/input.json",
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/separator.json",
+    "https://kumiko.swiftlylabs.net/r/sheet.json",
+    "https://kumiko.swiftlylabs.net/r/skeleton.json",
+    "https://kumiko.swiftlylabs.net/r/tooltip.json",
+    "https://kumiko.swiftlylabs.net/r/use-mobile.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

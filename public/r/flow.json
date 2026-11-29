@@ -4,8 +4,8 @@
   "title": "flow",
   "description": "Directed flow diagram of nodes, connectors and parallel branches.",
   "registryDependencies": [
-    "motion",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

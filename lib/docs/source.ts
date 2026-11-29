@@ -75,7 +75,9 @@ export function readRegistryItem(slug: string): RegistryItem {
   )
   return {
     dependencies: raw.dependencies ?? [],
-    registryDependencies: raw.registryDependencies ?? [],
+    registryDependencies: (raw.registryDependencies ?? []).map((d: string) =>
+      d.replace(/^https:\/\/kumiko\.swiftlylabs\.net\/r\/(.+)\.json$/, "$1")
+    ),
     files: (raw.files ?? []).map((f: { path: string; content: string }) => ({
       path: f.path,
       content: normalize(f.content),

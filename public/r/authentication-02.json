@@ -7,11 +7,11 @@
     "lucide-react"
   ],
   "registryDependencies": [
-    "button",
-    "card",
-    "checkbox",
-    "field",
-    "input"
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/card.json",
+    "https://kumiko.swiftlylabs.net/r/checkbox.json",
+    "https://kumiko.swiftlylabs.net/r/field.json",
+    "https://kumiko.swiftlylabs.net/r/input.json"
   ],
   "files": [
     {

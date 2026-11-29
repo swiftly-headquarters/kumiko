@@ -7,10 +7,10 @@
     "class-variance-authority"
   ],
   "registryDependencies": [
-    "button",
-    "input",
-    "textarea",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/input.json",
+    "https://kumiko.swiftlylabs.net/r/textarea.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

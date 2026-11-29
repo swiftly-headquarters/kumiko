@@ -41,7 +41,7 @@
       "title": "accordion",
       "description": "accordion component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/accordion.tsx",
@@ -55,7 +55,7 @@
       "title": "alert-dialog",
       "description": "alert-dialog component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/alert-dialog.tsx",
@@ -69,7 +69,7 @@
       "title": "alert",
       "description": "alert component.",
       "dependencies": ["class-variance-authority"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/alert.tsx",
@@ -83,7 +83,7 @@
       "title": "aspect-ratio",
       "description": "aspect-ratio component.",
       "dependencies": [],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/aspect-ratio.tsx",
@@ -97,7 +97,7 @@
       "title": "attachment",
       "description": "attachment component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/attachment.tsx",
@@ -111,7 +111,7 @@
       "title": "autocomplete",
       "description": "Free-form text input with a filtered suggestion list.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["input-group", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/input-group.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/autocomplete.tsx",
@@ -125,7 +125,7 @@
       "title": "avatar",
       "description": "avatar component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/avatar.tsx",
@@ -139,7 +139,7 @@
       "title": "badge",
       "description": "badge component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/badge.tsx",
@@ -153,7 +153,7 @@
       "title": "breadcrumb",
       "description": "breadcrumb component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/breadcrumb.tsx",
@@ -167,7 +167,7 @@
       "title": "bubble",
       "description": "bubble component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/bubble.tsx",
@@ -181,7 +181,7 @@
       "title": "button-group",
       "description": "button-group component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["separator", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/separator.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/button-group.tsx",
@@ -195,7 +195,7 @@
       "title": "button",
       "description": "button component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/button.tsx",
@@ -209,7 +209,7 @@
       "title": "calendar",
       "description": "calendar component.",
       "dependencies": ["lucide-react", "react-day-picker"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/calendar.tsx",
@@ -223,7 +223,7 @@
       "title": "card",
       "description": "card component.",
       "dependencies": [],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/card.tsx",
@@ -237,7 +237,7 @@
       "title": "carousel",
       "description": "carousel component.",
       "dependencies": ["embla-carousel-react", "lucide-react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/carousel.tsx",
@@ -250,7 +250,7 @@
       "type": "registry:ui",
       "title": "flow",
       "description": "Directed flow diagram of nodes, connectors and parallel branches.",
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/flow.tsx",
@@ -264,7 +264,7 @@
       "title": "world-map",
       "description": "SVG world map with choropleth, bubbles and status probes.",
       "dependencies": ["d3-geo", "topojson-client", "world-atlas", "motion"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/world-map.tsx",
@@ -278,7 +278,7 @@
       "title": "chart",
       "description": "chart component.",
       "dependencies": ["recharts"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/chart.tsx",
@@ -292,7 +292,7 @@
       "title": "checkbox",
       "description": "checkbox component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/checkbox.tsx",
@@ -306,7 +306,7 @@
       "title": "code-block",
       "description": "code-block component.",
       "dependencies": ["class-variance-authority", "lucide-react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/code-block.tsx",
@@ -320,7 +320,7 @@
       "title": "collapsible",
       "description": "collapsible component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json"],
       "files": [
         {
           "path": "components/ui/collapsible.tsx",
@@ -334,7 +334,7 @@
       "title": "combobox",
       "description": "combobox component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["button", "input-group", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/input-group.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/combobox.tsx",
@@ -348,7 +348,7 @@
       "title": "command",
       "description": "command component.",
       "dependencies": ["cmdk", "lucide-react"],
-      "registryDependencies": ["dialog", "input-group", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/dialog.json", "https://kumiko.swiftlylabs.net/r/input-group.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/command.tsx",
@@ -362,7 +362,7 @@
       "title": "context-menu",
       "description": "context-menu component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/context-menu.tsx",
@@ -376,7 +376,7 @@
       "title": "dialog",
       "description": "dialog component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/dialog.tsx",
@@ -404,7 +404,7 @@
       "title": "drawer",
       "description": "drawer component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/drawer.tsx",
@@ -418,7 +418,7 @@
       "title": "dropdown-menu",
       "description": "dropdown-menu component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/dropdown-menu.tsx",
@@ -432,7 +432,7 @@
       "title": "empty",
       "description": "empty component.",
       "dependencies": ["class-variance-authority"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/empty.tsx",
@@ -446,7 +446,7 @@
       "title": "field",
       "description": "field component.",
       "dependencies": ["class-variance-authority"],
-      "registryDependencies": ["label", "motion", "separator", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/label.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/separator.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/field.tsx",
@@ -460,7 +460,7 @@
       "title": "color-picker",
       "description": "Color picker with a saturation and brightness area, hue slider, hex field and swatches.",
       "dependencies": [],
-      "registryDependencies": ["input", "popover", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/input.json", "https://kumiko.swiftlylabs.net/r/popover.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/color-picker.tsx",
@@ -474,7 +474,7 @@
       "title": "file-input",
       "description": "File picker in four designs: field, drop zone, button and image, with validation.",
       "dependencies": ["lucide-react", "motion"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/file-input.tsx",
@@ -488,7 +488,7 @@
       "title": "hover-card",
       "description": "hover-card component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/hover-card.tsx",
@@ -502,7 +502,7 @@
       "title": "input-group",
       "description": "input-group component.",
       "dependencies": ["class-variance-authority"],
-      "registryDependencies": ["button", "input", "textarea", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/input.json", "https://kumiko.swiftlylabs.net/r/textarea.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/input-group.tsx",
@@ -516,7 +516,7 @@
       "title": "input-otp",
       "description": "input-otp component.",
       "dependencies": ["input-otp", "lucide-react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/input-otp.tsx",
@@ -530,7 +530,7 @@
       "title": "input",
       "description": "input component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/input.tsx",
@@ -544,7 +544,7 @@
       "title": "item",
       "description": "item component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["motion", "separator", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/separator.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/item.tsx",
@@ -558,7 +558,7 @@
       "title": "kbd",
       "description": "kbd component.",
       "dependencies": [],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/kbd.tsx",
@@ -572,7 +572,7 @@
       "title": "label",
       "description": "label component.",
       "dependencies": [],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/label.tsx",
@@ -586,7 +586,7 @@
       "title": "marker",
       "description": "marker component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/marker.tsx",
@@ -600,7 +600,7 @@
       "title": "menubar",
       "description": "menubar component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["dropdown-menu", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/dropdown-menu.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/menubar.tsx",
@@ -614,7 +614,7 @@
       "title": "message-scroller",
       "description": "message-scroller component.",
       "dependencies": ["@shadcn/react", "lucide-react"],
-      "registryDependencies": ["button", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/message-scroller.tsx",
@@ -628,7 +628,7 @@
       "title": "message",
       "description": "message component.",
       "dependencies": [],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/message.tsx",
@@ -642,7 +642,7 @@
       "title": "native-select",
       "description": "native-select component.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/native-select.tsx",
@@ -660,7 +660,7 @@
         "class-variance-authority",
         "lucide-react"
       ],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/navigation-menu.tsx",
@@ -674,7 +674,7 @@
       "title": "pagination",
       "description": "pagination component.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/pagination.tsx",
@@ -688,7 +688,7 @@
       "title": "popover",
       "description": "popover component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/popover.tsx",
@@ -702,7 +702,7 @@
       "title": "progress",
       "description": "progress component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/progress.tsx",
@@ -716,7 +716,7 @@
       "title": "questionnaire",
       "description": "questionnaire component.",
       "dependencies": ["@shadcn/react", "lucide-react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/questionnaire.tsx",
@@ -730,7 +730,7 @@
       "title": "radio-group",
       "description": "radio-group component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/radio-group.tsx",
@@ -744,7 +744,7 @@
       "title": "resizable",
       "description": "resizable component.",
       "dependencies": ["react-resizable-panels"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/resizable.tsx",
@@ -758,7 +758,7 @@
       "title": "scroll-area",
       "description": "scroll-area component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/scroll-area.tsx",
@@ -772,7 +772,7 @@
       "title": "select",
       "description": "select component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/select.tsx",
@@ -786,7 +786,7 @@
       "title": "separator",
       "description": "separator component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/separator.tsx",
@@ -800,7 +800,7 @@
       "title": "sheet",
       "description": "sheet component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/sheet.tsx",
@@ -819,15 +819,15 @@
         "lucide-react"
       ],
       "registryDependencies": [
-        "button",
-        "input",
-        "motion",
-        "separator",
-        "sheet",
-        "skeleton",
-        "tooltip",
-        "use-mobile",
-        "utils"
+        "https://kumiko.swiftlylabs.net/r/button.json",
+        "https://kumiko.swiftlylabs.net/r/input.json",
+        "https://kumiko.swiftlylabs.net/r/motion.json",
+        "https://kumiko.swiftlylabs.net/r/separator.json",
+        "https://kumiko.swiftlylabs.net/r/sheet.json",
+        "https://kumiko.swiftlylabs.net/r/skeleton.json",
+        "https://kumiko.swiftlylabs.net/r/tooltip.json",
+        "https://kumiko.swiftlylabs.net/r/use-mobile.json",
+        "https://kumiko.swiftlylabs.net/r/utils.json"
       ],
       "files": [
         {
@@ -842,7 +842,7 @@
       "title": "skeleton",
       "description": "skeleton component.",
       "dependencies": [],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/skeleton.tsx",
@@ -862,7 +862,7 @@
       "title": "slider",
       "description": "slider component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/slider.tsx",
@@ -876,7 +876,7 @@
       "title": "spinner",
       "description": "spinner component.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/spinner.tsx",
@@ -896,7 +896,7 @@
       "title": "switch",
       "description": "switch component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/switch.tsx",
@@ -910,7 +910,7 @@
       "title": "table",
       "description": "table component.",
       "dependencies": [],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/table.tsx",
@@ -924,7 +924,7 @@
       "title": "tag-input",
       "description": "Creatable multi-value input for free-form tags.",
       "dependencies": ["lucide-react", "motion"],
-      "registryDependencies": ["button", "field", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/field.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/tag-input.tsx",
@@ -938,7 +938,7 @@
       "title": "tabs",
       "description": "tabs component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/tabs.tsx",
@@ -952,7 +952,7 @@
       "title": "textarea",
       "description": "textarea component.",
       "dependencies": [],
-      "registryDependencies": ["utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/textarea.tsx",
@@ -966,7 +966,7 @@
       "title": "toast",
       "description": "toast component.",
       "dependencies": ["@base-ui/react", "lucide-react"],
-      "registryDependencies": ["button", "motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/toast.tsx",
@@ -980,7 +980,7 @@
       "title": "toggle-group",
       "description": "toggle-group component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["motion", "toggle", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/toggle.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/toggle-group.tsx",
@@ -994,7 +994,7 @@
       "title": "toggle",
       "description": "toggle component.",
       "dependencies": ["@base-ui/react", "class-variance-authority"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/toggle.tsx",
@@ -1008,7 +1008,7 @@
       "title": "tooltip",
       "description": "tooltip component.",
       "dependencies": ["@base-ui/react"],
-      "registryDependencies": ["motion", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/tooltip.tsx",
@@ -1022,7 +1022,7 @@
       "title": "trace",
       "description": "trace component.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": ["collapsible", "utils"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/collapsible.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
       "files": [
         {
           "path": "components/ui/trace.tsx",
@@ -1065,16 +1065,16 @@
       "description": "Collapsible sidebar with org switcher, header with centered search across this app and others, theme toggle, user menu and skeleton loading state.",
       "dependencies": ["lucide-react", "motion", "next-themes"],
       "registryDependencies": [
-        "avatar",
-        "button",
-        "command",
-        "dropdown-menu",
-        "kbd",
-        "separator",
-        "sidebar",
-        "skeleton",
-        "spinner",
-        "toggle-group"
+        "https://kumiko.swiftlylabs.net/r/avatar.json",
+        "https://kumiko.swiftlylabs.net/r/button.json",
+        "https://kumiko.swiftlylabs.net/r/command.json",
+        "https://kumiko.swiftlylabs.net/r/dropdown-menu.json",
+        "https://kumiko.swiftlylabs.net/r/kbd.json",
+        "https://kumiko.swiftlylabs.net/r/separator.json",
+        "https://kumiko.swiftlylabs.net/r/sidebar.json",
+        "https://kumiko.swiftlylabs.net/r/skeleton.json",
+        "https://kumiko.swiftlylabs.net/r/spinner.json",
+        "https://kumiko.swiftlylabs.net/r/toggle-group.json"
       ],
       "files": [
         {
@@ -1132,13 +1132,13 @@
       "description": "Top navigation, KPI cards with trends, traffic area chart, top pages and a recent sign-ups table.",
       "dependencies": ["lucide-react", "recharts"],
       "registryDependencies": [
-        "avatar",
-        "button",
-        "chart",
-        "input-group",
-        "progress",
-        "table",
-        "toggle-group"
+        "https://kumiko.swiftlylabs.net/r/avatar.json",
+        "https://kumiko.swiftlylabs.net/r/button.json",
+        "https://kumiko.swiftlylabs.net/r/chart.json",
+        "https://kumiko.swiftlylabs.net/r/input-group.json",
+        "https://kumiko.swiftlylabs.net/r/progress.json",
+        "https://kumiko.swiftlylabs.net/r/table.json",
+        "https://kumiko.swiftlylabs.net/r/toggle-group.json"
       ],
       "files": [
         {
@@ -1161,12 +1161,12 @@
       "description": "Collapsible icon sidebar, revenue KPIs, monthly revenue bar chart and a filterable recent orders table.",
       "dependencies": ["lucide-react", "recharts"],
       "registryDependencies": [
-        "avatar",
-        "chart",
-        "input-group",
-        "sidebar",
-        "table",
-        "toggle-group"
+        "https://kumiko.swiftlylabs.net/r/avatar.json",
+        "https://kumiko.swiftlylabs.net/r/chart.json",
+        "https://kumiko.swiftlylabs.net/r/input-group.json",
+        "https://kumiko.swiftlylabs.net/r/sidebar.json",
+        "https://kumiko.swiftlylabs.net/r/table.json",
+        "https://kumiko.swiftlylabs.net/r/toggle-group.json"
       ],
       "files": [
         {
@@ -1189,13 +1189,13 @@
       "description": "Kanban board with sprint header, avatar stack, view tabs and task cards with progress, comments and attachments.",
       "dependencies": ["lucide-react"],
       "registryDependencies": [
-        "avatar",
-        "badge",
-        "breadcrumb",
-        "button",
-        "progress",
-        "separator",
-        "tabs"
+        "https://kumiko.swiftlylabs.net/r/avatar.json",
+        "https://kumiko.swiftlylabs.net/r/badge.json",
+        "https://kumiko.swiftlylabs.net/r/breadcrumb.json",
+        "https://kumiko.swiftlylabs.net/r/button.json",
+        "https://kumiko.swiftlylabs.net/r/progress.json",
+        "https://kumiko.swiftlylabs.net/r/separator.json",
+        "https://kumiko.swiftlylabs.net/r/tabs.json"
       ],
       "files": [
         {
@@ -1217,7 +1217,7 @@
       "title": "Sign in",
       "description": "Centered sign-in card with Google, Microsoft and GitHub, single sign-on, email and password, remember me and passkey.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": ["button", "card", "checkbox", "field", "input"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/card.json", "https://kumiko.swiftlylabs.net/r/checkbox.json", "https://kumiko.swiftlylabs.net/r/field.json", "https://kumiko.swiftlylabs.net/r/input.json"],
       "files": [
         {
           "path": "components/docs/logo.tsx",
@@ -1243,7 +1243,7 @@
       "title": "Sign up",
       "description": "Split layout with a testimonial panel, social sign-up, work email and a live password strength checklist.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": ["button", "card", "checkbox", "field", "input"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/card.json", "https://kumiko.swiftlylabs.net/r/checkbox.json", "https://kumiko.swiftlylabs.net/r/field.json", "https://kumiko.swiftlylabs.net/r/input.json"],
       "files": [
         {
           "path": "components/docs/logo.tsx",
@@ -1269,7 +1269,7 @@
       "title": "Single sign-on flow",
       "description": "Email-first sign-in that detects SSO domains, with passkey and a one-time code step.",
       "dependencies": ["lucide-react"],
-      "registryDependencies": ["button", "card", "field", "input", "input-otp"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/card.json", "https://kumiko.swiftlylabs.net/r/field.json", "https://kumiko.swiftlylabs.net/r/input.json", "https://kumiko.swiftlylabs.net/r/input-otp.json"],
       "files": [
         {
           "path": "components/docs/logo.tsx",

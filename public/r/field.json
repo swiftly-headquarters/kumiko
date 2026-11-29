@@ -7,10 +7,10 @@
     "class-variance-authority"
   ],
   "registryDependencies": [
-    "label",
-    "motion",
-    "separator",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/label.json",
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/separator.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

@@ -5,7 +5,7 @@
   "description": "textarea component.",
   "dependencies": [],
   "registryDependencies": [
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

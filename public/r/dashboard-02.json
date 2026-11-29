@@ -8,13 +8,13 @@
     "recharts"
   ],
   "registryDependencies": [
-    "avatar",
-    "button",
-    "chart",
-    "input-group",
-    "progress",
-    "table",
-    "toggle-group"
+    "https://kumiko.swiftlylabs.net/r/avatar.json",
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/chart.json",
+    "https://kumiko.swiftlylabs.net/r/input-group.json",
+    "https://kumiko.swiftlylabs.net/r/progress.json",
+    "https://kumiko.swiftlylabs.net/r/table.json",
+    "https://kumiko.swiftlylabs.net/r/toggle-group.json"
   ],
   "files": [
     {

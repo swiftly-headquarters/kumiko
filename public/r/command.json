@@ -8,10 +8,10 @@
     "lucide-react"
   ],
   "registryDependencies": [
-    "dialog",
-    "input-group",
-    "motion",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/dialog.json",
+    "https://kumiko.swiftlylabs.net/r/input-group.json",
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

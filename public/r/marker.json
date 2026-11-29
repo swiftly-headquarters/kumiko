@@ -8,7 +8,7 @@
     "class-variance-authority"
   ],
   "registryDependencies": [
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

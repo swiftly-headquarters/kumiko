@@ -9,16 +9,16 @@
     "next-themes"
   ],
   "registryDependencies": [
-    "avatar",
-    "button",
-    "command",
-    "dropdown-menu",
-    "kbd",
-    "separator",
-    "sidebar",
-    "skeleton",
-    "spinner",
-    "toggle-group"
+    "https://kumiko.swiftlylabs.net/r/avatar.json",
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/command.json",
+    "https://kumiko.swiftlylabs.net/r/dropdown-menu.json",
+    "https://kumiko.swiftlylabs.net/r/kbd.json",
+    "https://kumiko.swiftlylabs.net/r/separator.json",
+    "https://kumiko.swiftlylabs.net/r/sidebar.json",
+    "https://kumiko.swiftlylabs.net/r/skeleton.json",
+    "https://kumiko.swiftlylabs.net/r/spinner.json",
+    "https://kumiko.swiftlylabs.net/r/toggle-group.json"
   ],
   "files": [
     {

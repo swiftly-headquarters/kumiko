@@ -5,8 +5,8 @@
   "description": "message component.",
   "dependencies": [],
   "registryDependencies": [
-    "motion",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

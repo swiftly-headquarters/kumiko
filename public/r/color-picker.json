@@ -5,9 +5,9 @@
   "description": "Color picker with a saturation and brightness area, hue slider, hex field and swatches.",
   "dependencies": [],
   "registryDependencies": [
-    "input",
-    "popover",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/input.json",
+    "https://kumiko.swiftlylabs.net/r/popover.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

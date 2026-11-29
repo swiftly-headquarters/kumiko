@@ -7,11 +7,11 @@
     "lucide-react"
   ],
   "registryDependencies": [
-    "button",
-    "card",
-    "field",
-    "input",
-    "input-otp"
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/card.json",
+    "https://kumiko.swiftlylabs.net/r/field.json",
+    "https://kumiko.swiftlylabs.net/r/input.json",
+    "https://kumiko.swiftlylabs.net/r/input-otp.json"
   ],
   "files": [
     {

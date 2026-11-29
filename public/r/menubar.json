@@ -8,9 +8,9 @@
     "lucide-react"
   ],
   "registryDependencies": [
-    "dropdown-menu",
-    "motion",
-    "utils"
+    "https://kumiko.swiftlylabs.net/r/dropdown-menu.json",
+    "https://kumiko.swiftlylabs.net/r/motion.json",
+    "https://kumiko.swiftlylabs.net/r/utils.json"
   ],
   "files": [
     {

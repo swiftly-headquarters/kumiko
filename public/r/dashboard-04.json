@@ -7,13 +7,13 @@
     "lucide-react"
   ],
   "registryDependencies": [
-    "avatar",
-    "badge",
-    "breadcrumb",
-    "button",
-    "progress",
-    "separator",
-    "tabs"
+    "https://kumiko.swiftlylabs.net/r/avatar.json",
+    "https://kumiko.swiftlylabs.net/r/badge.json",
+    "https://kumiko.swiftlylabs.net/r/breadcrumb.json",
+    "https://kumiko.swiftlylabs.net/r/button.json",
+    "https://kumiko.swiftlylabs.net/r/progress.json",
+    "https://kumiko.swiftlylabs.net/r/separator.json",
+    "https://kumiko.swiftlylabs.net/r/tabs.json"
   ],
   "files": [
     {
