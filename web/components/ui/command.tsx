@@ -24,7 +24,7 @@ function CommandBase({
     <CommandPrimitive
       data-slot="command"
       className={cn(
-        "flex size-full flex-col overflow-hidden rounded-xl! bg-popover/75 backdrop-blur-2xl backdrop-saturate-[1.8] p-1 text-popover-foreground",
+        "flex size-full flex-col overflow-hidden rounded-xl! bg-popover/75 p-1 text-popover-foreground backdrop-blur-2xl backdrop-saturate-[1.8]",
         className
       )}
       {...props}
@@ -59,7 +59,9 @@ function CommandDialog({
         )}
         showCloseButton={showCloseButton}
       >
-        <Command className="bg-transparent backdrop-blur-none backdrop-saturate-100">{children}</Command>
+        <Command className="bg-transparent backdrop-blur-none backdrop-saturate-100">
+          {children}
+        </Command>
       </DialogContent>
     </Dialog>
   )
@@ -164,15 +166,29 @@ function CommandSeparator({
   )
 }
 
+// The item is a motion element itself rather than using asChild: for base-* styles
+// the shadcn CLI rewrites any asChild into Base UI's render prop, which cmdk lacks.
+const MotionCommandItem = motion.create(CommandPrimitive.Item)
+
 function CommandItem({
   className,
   children,
+  ref,
   ...props
-}: ComponentProps<typeof CommandPrimitive.Item>) {
+}: Omit<
+  ComponentProps<typeof CommandPrimitive.Item>,
+  "onDrag" | "onDragStart" | "onDragEnd" | "onAnimationStart"
+>) {
   const press = usePress()
   return (
-    <CommandPrimitive.Item
-      asChild
+    <MotionCommandItem
+      ref={(el: HTMLDivElement | null) => {
+        guardScroll(el)
+        if (typeof ref === "function") ref(el)
+        else if (ref) ref.current = el
+      }}
+      {...press}
+      transition={fast}
       data-slot="command-item"
       className={cn(
         "group/command-item relative flex cursor-default items-center gap-2 rounded-sm px-2 py-1.5 text-sm outline-hidden select-none in-data-[slot=dialog-content]:rounded-lg! data-[disabled=true]:pointer-events-none data-[disabled=true]:opacity-50 data-selected:bg-muted data-selected:text-foreground [&_svg]:pointer-events-none [&_svg]:shrink-0 [&_svg:not([class*='size-'])]:size-4 data-selected:*:[svg]:text-foreground",
@@ -180,11 +196,9 @@ function CommandItem({
       )}
       {...props}
     >
-      <motion.div ref={guardScroll} {...press} transition={fast}>
-        {children}
-        <CheckIcon className="ml-auto opacity-0 group-has-data-[slot=command-shortcut]/command-item:hidden group-data-[checked=true]/command-item:opacity-100" />
-      </motion.div>
-    </CommandPrimitive.Item>
+      {children}
+      <CheckIcon className="ml-auto opacity-0 group-has-data-[slot=command-shortcut]/command-item:hidden group-data-[checked=true]/command-item:opacity-100" />
+    </MotionCommandItem>
   )
 }
 
