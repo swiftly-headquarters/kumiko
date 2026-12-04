@@ -420,6 +420,14 @@ export const components: ComponentEntry[] = [
     description: "Thin line that divides content, horizontal or vertical.",
   },
   {
+    slug: "canvas",
+    title: "Canvas",
+    group: "display",
+    visual: true,
+    description:
+      "Pannable, zoomable surface with draggable nodes and connecting edges.",
+  },
+  {
     slug: "flow",
     title: "Flow",
     group: "display",

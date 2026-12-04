@@ -1,0 +1,92 @@
+[
+  {
+    "prop": "Canvas controls",
+    "type": "boolean",
+    "default": "true",
+    "description": "Shows the zoom out, zoom in and fit-to-view buttons."
+  },
+  {
+    "prop": "Canvas zoomOnScroll",
+    "type": "boolean",
+    "default": "false",
+    "description": "Zooms with the plain scroll wheel. Otherwise zoom needs Ctrl or ⌘, so the page can still scroll."
+  },
+  {
+    "prop": "Canvas animated",
+    "type": "boolean",
+    "default": "inherits",
+    "description": "Turns the animated edge dashes on or off."
+  },
+  {
+    "prop": "Canvas className",
+    "type": "string",
+    "default": "-",
+    "description": "Classes for the canvas. It is h-112 and w-full by default."
+  },
+  {
+    "prop": "CanvasNode id",
+    "type": "string",
+    "default": "-",
+    "description": "Unique name that edges use to refer to the node."
+  },
+  {
+    "prop": "CanvasNode x",
+    "type": "number",
+    "default": "0",
+    "description": "Starting horizontal position. After mount the canvas owns the position."
+  },
+  {
+    "prop": "CanvasNode y",
+    "type": "number",
+    "default": "0",
+    "description": "Starting vertical position. After mount the canvas owns the position."
+  },
+  {
+    "prop": "CanvasNode draggable",
+    "type": "boolean",
+    "default": "true",
+    "description": "Lets the user move the node. Presses on buttons, links and inputs never drag."
+  },
+  {
+    "prop": "CanvasNode onMove",
+    "type": "(position: { x: number; y: number }) => void",
+    "default": "-",
+    "description": "Called with the new position when a drag ends."
+  },
+  {
+    "prop": "CanvasNode render",
+    "type": "ReactElement",
+    "default": "-",
+    "description": "Replaces the default node element, including its styles."
+  },
+  {
+    "prop": "CanvasEdge from",
+    "type": "string",
+    "default": "-",
+    "description": "Id of the node the line leaves from. The line uses the side of that node facing the other node, and re-routes when either one moves."
+  },
+  {
+    "prop": "CanvasEdge to",
+    "type": "string",
+    "default": "-",
+    "description": "Id of the node the line enters, on the side facing the other node."
+  },
+  {
+    "prop": "CanvasEdge animated",
+    "type": "boolean",
+    "default": "false",
+    "description": "Draws the line dashed, with the dashes moving from source to target."
+  },
+  {
+    "prop": "CanvasEdge arrows",
+    "type": "boolean",
+    "default": "false",
+    "description": "Shows an arrowhead where the line enters the target node."
+  },
+  {
+    "prop": "CanvasEdge className",
+    "type": "string",
+    "default": "-",
+    "description": "Classes for the line. Its color is the text color."
+  }
+]

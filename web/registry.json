@@ -246,6 +246,20 @@
       ]
     },
     {
+      "name": "canvas",
+      "type": "registry:ui",
+      "title": "canvas",
+      "description": "Pannable, zoomable surface with draggable nodes and connecting edges.",
+      "dependencies": ["@base-ui/react", "lucide-react", "motion"],
+      "registryDependencies": ["https://kumiko.swiftlylabs.net/r/button.json", "https://kumiko.swiftlylabs.net/r/motion.json", "https://kumiko.swiftlylabs.net/r/utils.json"],
+      "files": [
+        {
+          "path": "components/ui/canvas.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
       "name": "flow",
       "type": "registry:ui",
       "title": "flow",
