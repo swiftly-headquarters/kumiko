@@ -34,7 +34,7 @@ export default function Page() {
         </pre>
         <p className="text-muted-foreground">
           <a
-            href="https://github.com/swiftly-headquarters/kura"
+            href="https://github.com/swiftlylabs/kura"
             target="_blank"
             rel="noopener noreferrer"
             className="text-foreground underline underline-offset-4"

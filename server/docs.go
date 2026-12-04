@@ -8,7 +8,7 @@ import (
 	"os"
 	"sync"
 
-	"github.com/swiftly-headquarters/minato/server"
+	"github.com/swiftlylabs/minato/server"
 )
 
 type Group struct {

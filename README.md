@@ -1,10 +1,10 @@
 # Kumiko
 
-Components built on Base UI and Motion, for SwiftlyLabs: the component docs, example blocks, a page builder, a theme creator and the shadcn registry at `/r/{name}.json`. Set up from the [Kura](https://github.com/swiftly-headquarters/kura) `web` template.
+Components built on Base UI and Motion, for SwiftlyLabs: the component docs, example blocks, a page builder, a theme creator and the shadcn registry at `/r/{name}.json`. Set up from the [Kura](https://github.com/swiftlylabs/kura) `web` template.
 
 | Folder   | What |
 | -------- | ---- |
-| `server` | Go server on [minato](https://github.com/swiftly-headquarters/minato). One binary serves REST, gRPC and gRPC-web on one port, the MCP server at `/mcp`, and the built web app with the registry. |
+| `server` | Go server on [minato](https://github.com/swiftlylabs/minato). One binary serves REST, gRPC and gRPC-web on one port, the MCP server at `/mcp`, and the built web app with the registry. |
 | `web`    | React app built with Vite and React Router. It calls the server through the gRPC-web client in `web/lib/sdk`, generated from `server/api.proto`. The components, blocks, demos and `registry.json` live here, at the same paths as before, so the registry output is unchanged. |
 
 ## How the docs data gets to the server
